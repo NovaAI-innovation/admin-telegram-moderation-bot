@@ -1,0 +1,73 @@
+# generated: 2025-12-29
+# project: admin
+# project_key: admin
+# tracking_system: file-system
+# story_location: _bmad-output/implementation-artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog → in-progress: Automatically when first story is created (via create-story)
+#   - in-progress → done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - SM typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+
+generated: "2025-12-29"
+project: admin
+project_key: admin
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+  epic-1: done
+  1-1-project-scaffolding-zero-trust-middleware: done
+  1-2-asynchronous-message-ingestion-the-queue: done
+  1-3-the-anti-scam-shield-link-filtering: done
+  1-4-high-speed-anti-spam-engine-regex: done
+  epic-1-retrospective: done
+  epic-2: done
+  2-1-join-challenge-captcha: done
+  2-2-new-member-probation-welcome: done
+  2-3-raid-detection-raid-mode-trigger: done
+  2-4-member-status-persistence-new-vs-vetted: done
+  epic-2-retrospective: done
+  epic-3: done
+  3-1-core-admin-commands-ban-mute-warn: done
+  3-2-automated-action-logs-audit-trail: done
+  3-3-dynamic-bot-configuration: done
+  epic-3-retrospective: done
+  epic-4: done
+  4-1-the-respect-pillar-sentiment-monitoring: done
+  4-2-user-reputation-scores: done
+  4-3-external-reputation-integration-cas-spamwatch: done
+  epic-4-retrospective: done
+  epic-5: done
+  5-1-the-appeal-path-user-interface: done
+  5-2-admin-appeal-review-private-channel: done
+  5-3-automated-action-reversal: done
+  epic-5-retrospective: done
+  epic-6: done
+  6-1-automated-7-day-message-purge: done
+  6-2-permanent-reputation-vs-volatile-content: done
+  epic-6-retrospective: done
